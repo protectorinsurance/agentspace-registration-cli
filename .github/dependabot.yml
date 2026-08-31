@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # One catch-all group per ecosystem: a single PR per ecosystem per run rather
+  # than one per dependency. Security updates stay ungrouped (a group defaults
+  # to applies-to: version-updates) so they remain individually reviewable.
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      all-python:
+        patterns: ["*"]
